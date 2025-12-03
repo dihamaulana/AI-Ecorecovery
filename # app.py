@@ -12,7 +12,7 @@ st.title("AI-EcoRecovery — Dashboard Pemulihan Ekonomi Pascabencana (Sibolga)"
 st.markdown("Interactive dashboard: prioritas hibah / pinjaman, MMB, cicilan aman, dan analisis sensitivitas.")
 
 # 1) DATA SOURCE: raw GitHub URL (ubah ke raw URL CSV di repo kalian)
-DATA_URL = st.secrets.get("DATA_URL", "https://raw.githubusercontent.com/<USERNAME>/<REPO>/main/sibolga_final_analysis_with_hibah.csv")
+DATA_URL = st.secrets.get("DATA_URL", "https://raw.githubusercontent.com/<USERNAME>/<REPO>/main/final_result.csv")
 
 @st.cache_data(ttl=300)
 def load_data(url):
@@ -87,3 +87,4 @@ st.download_button(label="Download CSV hasil filter", data=csv, file_name='sibol
 
 st.markdown("---")
 st.caption("Catatan: data simulasi. Untuk produksi, arahkan DATA_URL ke CSV yang terupdate di repo/Google Drive yang publik.")
+
